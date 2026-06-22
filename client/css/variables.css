@@ -1,0 +1,20 @@
+:root {
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --header-bg: #36382E;
+  --white-bg: #FAFAFA;
+  --box-bg: #f7f1f1;
+  --sidebar-bg: #45473b;
+  --sidebar-btn-color: #60634f;
+  --svg-fill: #FAFAFA;
+  --white-text: #FAFAFA;
+  --black-text: #121212;
+  --overlay-color:  rgba(0, 0, 0, 0.5);
+  --buttons-color: #36382E;
+  --general-shadow: #d1bfbf;
+  --sidebar-shadow: #32332b;
+  --header-shadow: #20201c;
+  --accent-color: #4A90E2;
+  --boxes-color: #f7f1f1;
+  --boxes-shadow: #dbd1d1;
+}

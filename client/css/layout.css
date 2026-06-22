@@ -1,0 +1,12 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 90px;
+    grid-template-rows: 90px 1fr;
+    min-height: 100vh;
+    grid-template-areas: "header sidebar"
+                         "main sidebar";
+    background-color: var(--white-bg);
+                         
+                         
+    
+}

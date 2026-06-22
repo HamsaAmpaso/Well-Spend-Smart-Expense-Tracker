@@ -1,0 +1,14 @@
+.main{
+    grid-area: main;
+    background-color: var(--white-bg);
+}
+
+.main.errored{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(0.6rem, 2vw, 1.1rem);
+    color: var(--black-text);
+    font-family: var(--font-heading);
+    text-align: center;
+}

@@ -1,0 +1,110 @@
+@media (max-width: 768px){
+    body{
+        grid-template-columns: 1fr;
+        grid-template-rows: 80px 1fr;
+        grid-template-areas: "header"
+                             "main";
+    }
+    .header{
+        border-radius: 0;
+        max-height: 80px;
+       
+
+    }
+    .sidebar{
+        right: -200%;
+        position: fixed;
+        min-width: 85px;
+       
+    }
+    .header svg{
+        width: 45px;
+        height: 80%;
+        transform: translateX(-80%);
+    }
+    .header h1{
+        margin-left: 3vw;
+        max-width: 250px;
+        font-size: 1.2rem;
+    }
+    .open{
+    display: flex;
+     }
+
+    #close{
+        display: flex;
+    }
+    .btn-container{
+         box-shadow: 0px 0px 0px var(--general-shadow);
+    }
+    .box{
+        gap: 2vh;
+        padding: 0;
+    }
+    .categories{
+        transform: translateY(138%);
+    }
+
+    #show-add::before{
+    transform: translateX(-84%);
+}
+#expenses::before{
+    transform: translateX(-82%);
+}
+#target::before{
+    transform: translateX(-75%);
+}
+#ranking::before{
+    transform: translateX(-77%);
+}
+#archive::before{
+    transform: translateX(-73%);
+}
+#close::before{
+    transform: translateX(-83%);
+}
+.btn::before{
+    transform: translateX(-79%);
+}
+.expense-box{
+    width: 95%;
+    
+}
+.expense-box p{
+    max-width: 70px;
+}
+.category-picker svg{
+    display: none;
+}
+.list{
+    transform: translateY(74% );
+}
+
+main.dashboard{
+    grid-template-columns: 1fr;
+    grid-template-rows: 200px;
+    grid-template-areas: "target"
+                         "num"
+                         "total"
+                         "average"
+                         "high"
+                         "low"
+                          "most"
+                          "food"
+                           "transpo"
+                           "others";
+}
+
+.target-boxes{
+    width: 90%;
+}
+.boxes{
+    width: 90%;
+}
+
+
+
+    
+
+}
+

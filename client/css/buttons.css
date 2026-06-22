@@ -1,0 +1,97 @@
+
+.btn{
+    height: 6%;
+    width: 77%;
+    background-color: var(--sidebar-btn-color);
+    border-radius: 4px;
+    box-shadow: 2px 3px 3px var(--sidebar-shadow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 180ms cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+#show-add{
+    margin-top: 2vh;
+}
+.btn svg{
+    fill: var(--svg-fill);
+    height: 75%;
+    width: 75%;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    background-color: var(--accent-color);
+}
+
+.btn:hover::before{
+    display: flex;
+}
+
+.btn::before{
+    content: attr(data-tooltip);
+    font-family: var(--font-body);
+    font-size: clamp(0.6rem, 2vw, 0.9rem);
+    position: fixed;
+    white-space: nowrap;
+    background-color: var(--sidebar-btn-color);
+    color: var(--white-text);
+    padding: clamp(0.5em, 2vw, 0.8em);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    text-shadow: 2px 3px 3px var(--sidebar-shadow);
+    transform: translateX(-75%);
+    opacity: 0.9;
+    display: none;
+}
+#show-add::before{
+    transform: translateX(-80%);
+}
+#expenses::before{
+    transform: translateX(-76%);
+}
+#target::before{
+    transform: translateX(-71%);
+}
+#ranking::before{
+    transform: translateX(-71%);
+}
+#archive::before{
+    transform: translateX(-69%);
+}
+#close::before{
+    transform: translateX(-78%);
+}
+#close{
+    display: none;
+}
+.open{
+    position: fixed;
+    top: 50%;
+    right: 1%;
+    height: 6%;
+    width: 3.4%;
+    background-color: var(--sidebar-btn-color);
+    border-radius: 4px;
+    z-index: 12;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 45px;
+    min-height: 50px;
+    opacity: 0.9;
+    display: none;
+    transition: all 180ms cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.open svg{
+    fill: var(--svg-fill);
+    height: 75%;
+    width: 75%;
+}
+.open:hover{
+    transform: scale(1.1);
+    background-color: var(--accent-color);
+}

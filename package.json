@@ -1,0 +1,26 @@
+{
+  "name": "well-spent-expense-tracker-system",
+  "version": "1.0.0",
+  "description": "well spent is a smart expense tracker system aims for users who wants reliable and useful expesne tracker system that can help them track theirexpense habits and expenses",
+  "keywords": [
+    "none"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "none"
+  },
+  "license": "MIT",
+  "author": "Hamsa Saumay Ampaso",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0",
+    "zod": "^4.4.3"
+  }
+}
